@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nike Redesign</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+  <h1 class="logo">NIKE</h1>
+
+  <ul class="nav-links">
+  <li>Home</li>
+  <li>Men</li>
+  <li>Women</li>
+<li id="auth-btn">Login</li>
+  <li onclick="goCart()">🛒 <span id="cart-count">0</span></li>
+</ul>
+
+
+</nav>
+
+  <!-- Hero Section -->
+ <section class="hero">
+
+  <video class="hero-video" autoplay muted loop playsinline>
+    <source src="./images/hero.mp4" type="video/mp4">
+  </video>
+
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <h1>JUST DO IT</h1>
+    <p>Step into the future of performance</p>
+    <button onclick="goCart()">Shop Now</button>
+  </div>
+
+</section>
+
+
+
+  <!-- Products -->
+ <section class="products">
+  <h2>Featured</h2>
+
+  <div class="product-grid">
+    <div class="card">
+      <img src="images/shoe_1.png" alt="Nike Shoe">
+      <h3>Air Zoom X</h3>
+      <p>₹9,999</p>
+      <button onclick="addToCart({ name: 'Air Zoom X', price: 9999 })">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="images/shoe_2.png" alt="Nike Shoe">
+      <h3>React Runner</h3>
+      <p>₹11,499</p>
+      <button onclick="addToCart({ name: 'React Runner', price: 11499 })">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="images/shoe_3.png" alt="Nike Shoe">
+      <h3>Infinity Pro</h3>
+      <p>₹12,999</p>
+      <button onclick="addToCart({ name: 'Infinity Pro', price: 12999 })">Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="statement">
+  <h2>Designed for Speed. Built for Power.</h2>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
